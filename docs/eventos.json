@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T18:42-03:00",
+ "generado": "2026-12-01T08:08-03:00",
  "portales": {
   "allaccess": {
    "portal": "AllAccess",
@@ -12,9 +12,9 @@
   "alpogo": {
    "portal": "Alpogo",
    "ok": true,
-   "cantidad": 203,
+   "cantidad": 205,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
+   "ultima_ok": "2026-12-01T08:08-03:00",
    "segundos": 3
   },
   "autoentrada": {
@@ -22,24 +22,24 @@
    "ok": true,
    "cantidad": 5,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 3
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 7
   },
   "enigma": {
    "portal": "Enigma Tickets",
    "ok": true,
    "cantidad": 16,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 7
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 8
   },
   "entradauno": {
    "portal": "EntradaUno",
    "ok": true,
    "cantidad": 34,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 1
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 2
   },
   "eventbrite": {
    "portal": "Eventbrite",
@@ -52,113 +52,45 @@
   "livepass": {
    "portal": "Livepass",
    "ok": true,
-   "cantidad": 100,
+   "cantidad": 99,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 5
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 9
   },
   "passline": {
    "portal": "Passline",
    "ok": true,
-   "cantidad": 885,
+   "cantidad": 902,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 6
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 7
   },
   "ticketek": {
    "portal": "Ticketek",
    "ok": true,
    "cantidad": 48,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 30
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 41
   },
   "tuentrada": {
    "portal": "Tu Entrada",
    "ok": true,
-   "cantidad": 65,
+   "cantidad": 64,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
-   "segundos": 10
+   "ultima_ok": "2026-12-01T08:08-03:00",
+   "segundos": 11
   },
   "ticketway": {
    "portal": "Ticketway",
    "ok": true,
    "cantidad": 12,
    "error": null,
-   "ultima_ok": "2026-11-30T18:42-03:00",
+   "ultima_ok": "2026-12-01T08:08-03:00",
    "segundos": 1
   }
  },
  "eventos": [
-  {
-   "titulo": "After LUNES - Jambao / 30 de noviembre",
-   "fecha": "2026-11-30T20:00",
-   "lugar": "Galpon B",
-   "ciudad": "CA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-832491-rec.jpg",
-   "categoria": "Música / Cumbia",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/after-lunes-jambao-30-de-noviembre",
-     "precio": 15000.0
-    }
-   ]
-  },
-  {
-   "titulo": "SAXOPATAS - 35 años con el Jazz - Lunes ON -Jazz Voyeur Club",
-   "fecha": "2026-11-30T20:30",
-   "lugar": "JAZZ VOYEUR CLUB - Hotel Melia Recoleta Plaza",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-828408-rec.jpg",
-   "categoria": "Música / Jazz",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/saxopatas-35-anos-con-el-jazz-lunes-on-jazz-voyeur-club",
-     "precio": 11000.0
-    }
-   ]
-  },
-  {
-   "titulo": "CABRERA - FATTORUSO",
-   "fecha": "2026-11-30T21:00",
-   "lugar": "Casa Sonora",
-   "ciudad": "Ituzaingó",
-   "provincia": "Buenos Aires",
-   "imagen": "https://bucket.tuentrada.com/cdn-cgi/image/width=590,height=548,format=auto,quality=85/bucket/events/cabrera-fattoruso/cabrera-fattoruso-image-main-1789412289.jpg",
-   "categoria": "Música",
-   "enlaces": [
-    {
-     "portal": "Tu Entrada",
-     "modulo": "tuentrada",
-     "url": "https://www.tuentrada.com/cabrera-fattoruso-ituzaingo",
-     "precio": null
-    }
-   ]
-  },
-  {
-   "titulo": "Emba - Noche de las voces en Café Berlín",
-   "fecha": "2026-11-30T21:00",
-   "lugar": "Café Berlín",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/10b2f802fbe933d102ebe4c6bd8355a1ecf9d98f.jpg?1792676522",
-   "categoria": "Teatro",
-   "enlaces": [
-    {
-     "portal": "Livepass",
-     "modulo": "livepass",
-     "url": "https://livepass.com.ar/events/emba-noche-de-las-voces-en-cafe-berlin",
-     "precio": 22400.0
-    }
-   ]
-  },
   {
    "titulo": "Giant Rooks en Vorterix",
    "fecha": "2026-12-01T19:00",
@@ -891,6 +823,23 @@
    ]
   },
   {
+   "titulo": "NOCHES DE BANDONEÓN - Julio Coviello, Diciembre",
+   "fecha": "2026-12-03T20:00",
+   "lugar": "La Tierra Invisible",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/noches-de-bandoneon-diciembre-583798-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/noches-de-bandoneon-diciembre",
+     "precio": 13000.0
+    }
+   ]
+  },
+  {
    "titulo": "QUE MAL TE SALE VIVIR",
    "fecha": "2026-12-03T20:00",
    "lugar": "Moscu Espacio Cultural",
@@ -938,6 +887,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/vedette-312",
      "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "Vocat Sessions",
+   "fecha": "2026-12-03T20:00",
+   "lugar": "Espacio Alem123",
+   "ciudad": "SAN ISIDRO",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835240-rec.jpg",
+   "categoria": "Música / Latin Music",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/vocat-sessions-03-12",
+     "precio": 30000.0
     }
    ]
   },
@@ -1367,23 +1333,6 @@
    ]
   },
   {
-   "titulo": "EL SHOW DE LOS PELADOS- COMEDY SHOW!",
-   "fecha": "2026-12-03T22:00",
-   "lugar": "CLUB TEMPLE - Espacio Studio",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/el-show-de-los-pelados-comedy-show-583268-rec.jpg",
-   "categoria": "Show",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/el-show-de-los-pelados-comedy-show-583268",
-     "precio": 25000.0
-    }
-   ]
-  },
-  {
    "titulo": "UOPA FIESTA 03/12 MAKENA CANTINA CLUB",
    "fecha": "2026-12-03T22:00",
    "lugar": "MAKENA CANTINA CLUB",
@@ -1448,6 +1397,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/bruma-presenta-orquesta-para-un-hombre-roto",
      "precio": 14000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Casa Gin Jueves 03/12 - Muelle Costanera",
+   "fecha": "2026-12-03T23:00",
+   "lugar": "EL MUELLE COSTANERA",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/fiestas.jpg",
+   "categoria": "Música / Disco",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/casa-gin-jueves-0312-muelle-costanera",
+     "precio": null
     }
    ]
   },
@@ -1537,6 +1503,23 @@
    ]
   },
   {
+   "titulo": "Downtempo Rooftop pres. Viernes 04 de Diciembre",
+   "fecha": "2026-12-04T19:00",
+   "lugar": "Downtempo Rooftop",
+   "ciudad": "CA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/downtempo-rooftop-pres-viernes-04-de-diciembre-584247-rec.jpg",
+   "categoria": "Música / Deep house",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/downtempo-rooftop-pres-viernes-04-de-diciembre",
+     "precio": null
+    }
+   ]
+  },
+  {
    "titulo": "KOMP EN CÓRDOBA; GOAT´S FEST",
    "fecha": "2026-12-04T19:00",
    "lugar": "990 Arte Club",
@@ -1550,6 +1533,23 @@
      "modulo": "alpogo",
      "url": "https://alpogo.com/evento/komp-en-cordoba-goats-fest-29404",
      "precio": 6000.0
+    }
+   ]
+  },
+  {
+   "titulo": "MOTOR DISCO - INDIANA - PLAYA FANTASMA - AUSTEROS",
+   "fecha": "2026-12-04T19:00",
+   "lugar": "CC. METAMORFOSIS",
+   "ciudad": "MONTE GRANDE",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/motor-disco-indiana-playa-fantasma-austeros-583836-rec.jpg",
+   "categoria": "Música / Música Argentina",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/motor-disco-indiana-playa-fantasma-austeros",
+     "precio": 2000.0
     }
    ]
   },
@@ -2246,7 +2246,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/buhocracia-dante-y-los-ranqueles-killer-bambinos-auditorio-oeste",
-     "precio": 15000.0
+     "precio": 18000.0
     }
    ]
   },
@@ -4388,6 +4388,23 @@
      "portal": "Alpogo",
      "modulo": "alpogo",
      "url": "https://alpogo.com/evento/show-de-mir-nicolas-en-bronx-party-x-west-party-30416",
+     "precio": 11000.0
+    }
+   ]
+  },
+  {
+   "titulo": "5.12 El Pliegue de la Ola - Ciclo de música inquietante",
+   "fecha": "2026-12-05T20:30",
+   "lugar": "Lalalá",
+   "ciudad": "CA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/512-el-pliegue-de-la-ola-ciclo-de-musica-inquietante-583965-rec.jpg",
+   "categoria": "Música / Electrónica",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/512-el-pliegue-de-la-ola-ciclo-de-musica-inquietante",
      "precio": 10000.0
     }
    ]
@@ -5345,6 +5362,23 @@
    ]
   },
   {
+   "titulo": "PIANO BAR - 05.12.26 - Crema",
+   "fecha": "2026-12-05T22:30",
+   "lugar": "Crema",
+   "ciudad": "ROSARIO",
+   "provincia": "Santa Fe",
+   "imagen": "https://imagenes.passline.com/eventos/piano-bar-051226-crema-583842-rec.jpg",
+   "categoria": "Música / Dance",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/piano-bar-051226-crema",
+     "precio": 19000.0
+    }
+   ]
+  },
+  {
    "titulo": "(05/12) GOLDEN HITS - Maldini x Melmac - LINE UP: ALDO HAYDAR; GONZALO CESAR; MAITE & SAMMITO; FILEN",
    "fecha": "2026-12-05T23:00",
    "lugar": "Maldini Alto Avellaneda",
@@ -6008,6 +6042,23 @@
    ]
   },
   {
+   "titulo": "Baile social / Time to Swing",
+   "fecha": "2026-12-06T19:00",
+   "lugar": "Swing City",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835914-rec.jpg",
+   "categoria": "Música / Blues",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/baile-social-time-to-swing-584265",
+     "precio": 15000.0
+    }
+   ]
+  },
+  {
    "titulo": "CARAS EXTRAÑAS - 6 DE DICIEMBRE 2026",
    "fecha": "2026-12-06T19:00",
    "lugar": "TEATRO FLORES",
@@ -6195,6 +6246,23 @@
    ]
   },
   {
+   "titulo": "FALLA DE ORIGEN - EXPERIMENTO SOBRE EL FUTURO",
+   "fecha": "2026-12-06T20:00",
+   "lugar": "QUETREN",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/falla-de-origen-experimento-sobre-el-futuro-583906-rec.jpg",
+   "categoria": "Festivales / Conciertos y Festivales",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/falla-de-origen-experimento-sobre-el-futuro",
+     "precio": 5000.0
+    }
+   ]
+  },
+  {
    "titulo": "Festival MONTE Suburbano",
    "fecha": "2026-12-06T20:00",
    "lugar": "Club Paraguay Guemes",
@@ -6327,23 +6395,6 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/naufragantes-joaquin-y-la-nueva-ola-en-club-conjura",
      "precio": 7500.0
-    }
-   ]
-  },
-  {
-   "titulo": "Pablo Granados - Tercera cita",
-   "fecha": "2026-12-06T20:00",
-   "lugar": "La Casa de Lolita",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/pablo-granados-tercera-cita-574941-rec.jpg",
-   "categoria": "Música / Indie",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/pablo-granados-tercera-cita-574941",
-     "precio": 40000.0
     }
    ]
   },
@@ -7759,6 +7810,57 @@
    ]
   },
   {
+   "titulo": "DOSIS DE PERREO - CASTELAR",
+   "fecha": "2026-12-07T23:30",
+   "lugar": "CHEKA - CASTELAR",
+   "ciudad": "CASTELAR",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/dosis-de-perreo-castelar-583865-rec.jpg",
+   "categoria": "Música / Reggaeton",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/dosis-de-perreo-castelar",
+     "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "Fiestas Babilonia especial Piojosa!",
+   "fecha": "2026-12-07T23:30",
+   "lugar": "El Padilla - Espacio Cultural",
+   "ciudad": "LOMAS DE ZAMORA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/fiestas-babilonia-especial-piojosa-584230-rec.jpg",
+   "categoria": "Festivales / Festival de Rock",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/fiestas-babilonia-especial-piojosa",
+     "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "GIG CREW EN VOX BS AS",
+   "fecha": "2026-12-07T23:30",
+   "lugar": "VOX CLUB",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835943-rec.jpg",
+   "categoria": "Música / Hardtechno",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/gig-crew-en-vox-bs-as",
+     "precio": null
+    }
+   ]
+  },
+  {
    "titulo": "Lucas Monzón en Moscú Espacio Cultural",
    "fecha": "2026-12-07T23:30",
    "lugar": "Moscu Espacio Cultural",
@@ -7805,6 +7907,23 @@
      "portal": "Eventbrite",
      "modulo": "eventbrite",
      "url": "https://www.eventbrite.com.ar/e/magos-en-ferona-tickets-2004626039447",
+     "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "SATEO X CEREZA",
+   "fecha": "2026-12-07T23:30",
+   "lugar": "CHEKA - RAMOS MEJIA",
+   "ciudad": "RAMOS MEJIA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/sateo-x-cereza-583847-rec.jpg",
+   "categoria": "Música / Reggaeton",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/sateo-x-cereza",
      "precio": null
     }
    ]
@@ -7974,14 +8093,14 @@
    "lugar": "Six Bar",
    "ciudad": "SAN MIGUEL",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/soda-stereo-cerati-homenaje-en-san-miguel-572768-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-836001-rec.jpg",
    "categoria": "Música / Rock",
    "enlaces": [
     {
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/soda-stereo-cerati-homenaje-en-san-miguel",
-     "precio": 9000.0
+     "precio": 12000.0
     }
    ]
   },
@@ -8032,7 +8151,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/los-amados-en-quetren",
-     "precio": 25000.0
+     "precio": 28000.0
     }
    ]
   },
@@ -8921,6 +9040,23 @@
    ]
   },
   {
+   "titulo": "NOCHES DE BANDONEÓN Francisco Martínez e Invitadxs, Julio Coviello",
+   "fecha": "2026-12-10T20:00",
+   "lugar": "La Tierra Invisible",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/noches-de-bandoneon-francisco-martinez-e-invitadxs-julio-coviello-583804-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/noches-de-bandoneon-francisco-martinez-e-invitadxs-julio-coviello",
+     "precio": 13000.0
+    }
+   ]
+  },
+  {
    "titulo": "Ricardo Confessori en Bar BB!!! / 10 de diciembre",
    "fecha": "2026-12-10T20:00",
    "lugar": "Bar BB",
@@ -8984,7 +9120,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/virado-seguire-mi-viaje-10-de-diciembre",
-     "precio": 18000.0
+     "precio": 20000.0
     }
    ]
   },
@@ -9342,6 +9478,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/1012-vista-al-fondo-felipe-fabregas",
      "precio": 10000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Ailen Peralta - Entre Nosotros junto a Leo Riviere",
+   "fecha": "2026-12-10T22:00",
+   "lugar": "Kataco´s Bowling Resto",
+   "ciudad": "SAN MIGUEL",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/ailen-peralta-entre-nosotros-junto-a-leo-riviere-583866-rec.jpg",
+   "categoria": "Música / Música Argentina",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/ailen-peralta-entre-nosotros-junto-a-leo-riviere",
+     "precio": 25000.0
     }
    ]
   },
@@ -10021,7 +10174,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/vie-1112-ehh-guacho-divas-dj-sonido-akapulco-en-hawaiian-love",
-     "precio": 18000.0
+     "precio": 12000.0
     }
    ]
   },
@@ -10209,6 +10362,23 @@
      "modulo": "allaccess",
      "url": "https://www.allaccess.com.ar/event/airbag",
      "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "ANDA PA JAM",
+   "fecha": "2026-12-11T21:00",
+   "lugar": "Base Cultural Ugarte",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/anda-pa-jam-584018-rec.jpg",
+   "categoria": "Música / 80S Music",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/anda-pa-jam",
+     "precio": 16000.0
     }
    ]
   },
@@ -10633,7 +10803,7 @@
      "portal": "Alpogo",
      "modulo": "alpogo",
      "url": "https://alpogo.com/evento/toch-en-unquillo-30213",
-     "precio": 18000.0
+     "precio": 20000.0
     }
    ]
   },
@@ -10667,7 +10837,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/viernes-de-samba-ultima-del-ano-11-de-diciembre",
-     "precio": 9000.0
+     "precio": 10500.0
     }
    ]
   },
@@ -10889,6 +11059,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/sunset-strip-festival-vol-ii",
      "precio": 15000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Norah Jones: un tributo a su universo musical",
+   "fecha": "2026-12-11T23:15",
+   "lugar": "Swing City",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835337-rec.jpg",
+   "categoria": "Música / Blues",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/norah-jones-un-tributo-a-su-universo-musical",
+     "precio": 18000.0
     }
    ]
   },
@@ -11562,6 +11749,23 @@
    ]
   },
   {
+   "titulo": "ESPACIO SIMONA: DRUIDA Y LAS RUINAS + ESTO ES OPIO + FRANCO PORTA",
+   "fecha": "2026-12-12T20:00",
+   "lugar": "Espacio Simona",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/espacio-simona-druida-y-las-ruinas-esto-es-opio-franco-porta-583880-rec.jpg",
+   "categoria": "Música / Alternative Rock",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/espacio-simona-druida-y-las-ruinas-esto-es-opio-franco-porta",
+     "precio": 6000.0
+    }
+   ]
+  },
+  {
    "titulo": "ETERNA INOCENCIA en Club Re Quilmes",
    "fecha": "2026-12-12T20:00",
    "lugar": "Club Re",
@@ -11783,6 +11987,23 @@
    ]
   },
   {
+   "titulo": "REY GARUFA en SAN MARTIN (ATP)",
+   "fecha": "2026-12-12T20:00",
+   "lugar": "Plug / Chankanab",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-812659-rec.jpg",
+   "categoria": "Música / Blues",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/rey-garufa-en-san-martin-atp",
+     "precio": 35000.0
+    }
+   ]
+  },
+  {
    "titulo": "ROSARIO SMOWING VUELVE A CÓRDOBA JUNTO A LOS COCINEROS",
    "fecha": "2026-12-12T20:00",
    "lugar": "Pez Volcán",
@@ -11817,6 +12038,23 @@
    ]
   },
   {
+   "titulo": "Reina Madre Tributo Queen San Miguel",
+   "fecha": "2026-12-12T20:00",
+   "lugar": "SIX BAR",
+   "ciudad": "SAN MIGUEL",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-815417-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/reina-madre-tributo-queen-san-miguel",
+     "precio": 25000.0
+    }
+   ]
+  },
+  {
    "titulo": "SAB 12.12 ► JAMBAO◄ INSPIRAZION - DJ MATYCLUB EN HAWAIIAN LOVE",
    "fecha": "2026-12-12T20:00",
    "lugar": "Hawaiian Love",
@@ -11829,7 +12067,24 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/sab-1212-jambao-dj-matyclub-en-hawaiian-love",
-     "precio": 18000.0
+     "precio": 12000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Santiago Alonso",
+   "fecha": "2026-12-12T20:00",
+   "lugar": "La Casa de Lolita",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/santiago-alonso-572079-rec.jpg",
+   "categoria": "Música / Indie",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/santiago-alonso",
+     "precio": 30000.0
     }
    ]
   },
@@ -11970,6 +12225,23 @@
    ]
   },
   {
+   "titulo": "Jazz Clásicos",
+   "fecha": "2026-12-12T20:30",
+   "lugar": "Palacio Balcarce",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/jazz-clasicos-583923-rec.jpg",
+   "categoria": "Música / Blues",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/jazz-clasicos",
+     "precio": 28000.0
+    }
+   ]
+  },
+  {
    "titulo": "MINOR MEETING",
    "fecha": "2026-12-12T20:45",
    "lugar": "Prez Jazz & Music Club",
@@ -12068,6 +12340,40 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/delirio-los-aspirantes",
      "precio": 15000.0
+    }
+   ]
+  },
+  {
+   "titulo": "El ARRIERO - BANDAS TRIBUTOS",
+   "fecha": "2026-12-12T21:00",
+   "lugar": "Parrilla “El arriero”",
+   "ciudad": "MORENO",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/el-arriero-bandas-tributos-584278-rec.jpg",
+   "categoria": "Música / Tribute Band",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/el-arriero-bandas-tributos",
+     "precio": null
+    }
+   ]
+  },
+  {
+   "titulo": "Enredadera Diciembre",
+   "fecha": "2026-12-12T21:00",
+   "lugar": "Base Cultural Ugarte",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835459-rec.jpg",
+   "categoria": "Música / Cumbia",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/enredadera-diciembre",
+     "precio": 16000.0
     }
    ]
   },
@@ -12463,6 +12769,23 @@
    ]
   },
   {
+   "titulo": "VIVO, Tributo a Cerati y Soda - Edición Aniversario | La Mona MuseoBar",
+   "fecha": "2026-12-12T21:00",
+   "lugar": "La Mona Museo Bar",
+   "ciudad": "Córdoba",
+   "provincia": "Córdoba",
+   "imagen": "https://imagenes.alpogo.com/eventos/b7a78714-c5c9-4f72-9395-a96d76ac2626.webp",
+   "categoria": "Tributo",
+   "enlaces": [
+    {
+     "portal": "Alpogo",
+     "modulo": "alpogo",
+     "url": "https://alpogo.com/evento/vivo-tributo-a-cerati-y-soda-edicion-aniversario-la-mona-museobar-30549",
+     "precio": 10000.0
+    }
+   ]
+  },
+  {
    "titulo": "Yodi Godoy + Luches rock en Makena",
    "fecha": "2026-12-12T21:00",
    "lugar": "Makena",
@@ -12497,6 +12820,23 @@
    ]
   },
   {
+   "titulo": "“Christmas Jazz Night” Ivan Papetti & Band",
+   "fecha": "2026-12-12T21:00",
+   "lugar": "TEATRO ALBUR",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835592-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/christmas-jazz-night-ivan-papetti-band-584070",
+     "precio": 20000.0
+    }
+   ]
+  },
+  {
    "titulo": "Sum Orquesta",
    "fecha": "2026-12-12T21:15",
    "lugar": "Swing City",
@@ -12527,6 +12867,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/p",
      "precio": 30000.0
+    }
+   ]
+  },
+  {
+   "titulo": "12.12 Antü + Odín",
+   "fecha": "2026-12-12T22:00",
+   "lugar": "Lalalá",
+   "ciudad": "CA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/1212-antu-odin-583986-rec.jpg",
+   "categoria": "Música / Pop Rock",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/1212-antu-odin",
+     "precio": 10000.0
     }
    ]
   },
@@ -14345,7 +14702,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/muestra-anual-de-escuela-de-rock-tempuja",
-     "precio": 15000.0
+     "precio": 20000.0
     }
    ]
   },
@@ -14372,7 +14729,7 @@
    "lugar": "CLUB TEMPLE - Espacio Studio",
    "ciudad": "CABA",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/anita-studio-sessions-583586-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835929-rec.jpg",
    "categoria": "Show",
    "enlaces": [
     {
@@ -14431,6 +14788,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/juana-silveyra",
      "precio": 20000.0
+    }
+   ]
+  },
+  {
+   "titulo": "NOCHES DE BANDONEÓN Pablo Gignoli y Los Pasajeros Permanentes, Julio Coviello",
+   "fecha": "2026-12-17T20:00",
+   "lugar": "La Tierra Invisible",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/noches-de-bandoneon-pablo-gignoli-y-los-pasajeros-permanentes-julio-coviello-583802-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/noches-de-bandoneon-pablo-gignoli-y-los-pasajeros-permanentes-julio-coviello",
+     "precio": 13000.0
     }
    ]
   },
@@ -14605,12 +14979,12 @@
    ]
   },
   {
-   "titulo": "EL FAROLITO Y BANDA SÚPER SORPRESA EN MAKENA!",
+   "titulo": "EL FAROLITO Y PIER EN MAKENA!",
    "fecha": "2026-12-17T21:00",
    "lugar": "Makena",
    "ciudad": "CABA",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/el-farolito-y-banda-super-sorpresa-en-makena-582700-rec_1.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835822-rec.jpg",
    "categoria": "Show",
    "enlaces": [
     {
@@ -14703,6 +15077,23 @@
      "modulo": "ticketek",
      "url": "https://www.ticketek.com.ar/zoe-gotusso/teatro-coliseo",
      "precio": 45200.0
+    }
+   ]
+  },
+  {
+   "titulo": "BAREMBOEING JAZZ ORKEST",
+   "fecha": "2026-12-17T21:15",
+   "lugar": "Swing City",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835599-rec.jpg",
+   "categoria": "Música / Jazz",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/baremboeing-jazz-orkest-584077",
+     "precio": 20000.0
     }
    ]
   },
@@ -15217,6 +15608,23 @@
    ]
   },
   {
+   "titulo": "TAMI LIPO & MILI",
+   "fecha": "2026-12-18T20:00",
+   "lugar": "La Gaucho",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/tami-lipo-mili-584116-rec.jpg",
+   "categoria": "Música / Argentine Folk Music",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/tami-lipo-mili",
+     "precio": 10000.0
+    }
+   ]
+  },
+  {
    "titulo": "TRINA TUDISCO, BANGGER!, VINTAGE ROCK en KOROVA",
    "fecha": "2026-12-18T20:00",
    "lugar": "Multiespacio Korova",
@@ -15264,6 +15672,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/viernes-1812-la-repandilla-flor-ahumada-dj-sonido-akapulco-en-hawaiian-love",
      "precio": 12000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Cuarto Blanco en PIMENTA",
+   "fecha": "2026-12-18T20:30",
+   "lugar": "PIMENTA",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/cuarto-blanco-en-pimenta-583818-rec.jpg",
+   "categoria": "Música / Conciertos",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/cuarto-blanco-en-pimenta",
+     "precio": 10000.0
     }
    ]
   },
@@ -15778,6 +16203,23 @@
    ]
   },
   {
+   "titulo": "Fidel Nadal en Luján!",
+   "fecha": "2026-12-18T22:00",
+   "lugar": "CCP ROCK BAR",
+   "ciudad": "LUJAN",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835671-rec.jpg",
+   "categoria": "Música / Reggae",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/fidel-nadal-en-lujan",
+     "precio": 10000.0
+    }
+   ]
+  },
+  {
    "titulo": "Funk Warriors en Ferona",
    "fecha": "2026-12-18T22:00",
    "lugar": "FERONA",
@@ -16050,25 +16492,25 @@
    ]
   },
   {
-   "titulo": "Festival Bandas Tributo edición Aniversarios Viernes 18 de Diciembre",
+   "titulo": "Festival Bandas Tributo edición Aniversarios Viernes 18 de Diciembre - free",
    "fecha": "2026-12-18T23:30",
    "lugar": "Studio Theater",
    "ciudad": "Córdoba",
    "provincia": "Córdoba",
-   "imagen": "https://imagenes.alpogo.com/eventos/b93c7d8e-d36f-4af2-97ae-15b76a69fb32.webp",
+   "imagen": "https://imagenes.alpogo.com/eventos/3ef88634-ef68-4a3f-b410-af1bdbe4dc1d.webp",
    "categoria": "Tributo",
    "enlaces": [
     {
      "portal": "Alpogo",
      "modulo": "alpogo",
-     "url": "https://alpogo.com/evento/festival-bandas-tributo-edicion-aniversarios-viernes-18-de-diciembre-30254",
-     "precio": 10000.0
+     "url": "https://alpogo.com/evento/festival-bandas-tributo-edicion-aniversarios-viernes-18-de-diciembre-free-30255",
+     "precio": null
     },
     {
      "portal": "Alpogo",
      "modulo": "alpogo",
-     "url": "https://alpogo.com/evento/festival-bandas-tributo-edicion-aniversarios-viernes-18-de-diciembre-free-30255",
-     "precio": null
+     "url": "https://alpogo.com/evento/festival-bandas-tributo-edicion-aniversarios-viernes-18-de-diciembre-30254",
+     "precio": 10000.0
     }
    ]
   },
@@ -16647,18 +17089,6 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/la-navidad-de-baccarat-jo-jo-jo",
      "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/la-navidad-de-baccarat-jo-jo-jo-573848",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/la-navidad-de-baccarat-jo-jo-jo-573849",
-     "precio": 58000.0
     }
    ]
   },
@@ -16863,6 +17293,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/muestra-de-canto-vuela-y-va-gimnasio-de-la-voz",
      "precio": 8000.0
+    }
+   ]
+  },
+  {
+   "titulo": "Mugre en el Rio!",
+   "fecha": "2026-12-19T20:00",
+   "lugar": "Beer And Wheels",
+   "ciudad": "VICENTE LOPEZ",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/mugre-en-el-rio-583869-rec.jpg",
+   "categoria": "Música / Alternative Rock Show",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/mugre-en-el-rio",
+     "precio": null
     }
    ]
   },
@@ -17513,6 +17960,23 @@
    ]
   },
   {
+   "titulo": "DAVE MODE tributo a Depeche Mode",
+   "fecha": "2026-12-19T22:00",
+   "lugar": "knowhere collectibles palermo",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/-835358-rec.jpg",
+   "categoria": "Música / Tribute Band",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/dave-mode-tributo-a-depeche-mode",
+     "precio": 20000.0
+    }
+   ]
+  },
+  {
    "titulo": "Demattei presenta La Piedra del Escándalo en Continuum Bar, Hurlingham",
    "fecha": "2026-12-19T22:00",
    "lugar": "Continuum Bar",
@@ -17700,6 +18164,23 @@
    ]
   },
   {
+   "titulo": "Fiesta 80s Buenos Aires CABA Discotick",
+   "fecha": "2026-12-19T23:30",
+   "lugar": "El Teatrito",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/fiesta-80s-buenos-aires-caba-discotick-584068-rec.jpg",
+   "categoria": "Música / 80S Music",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/fiesta-80s-buenos-aires-caba-discotick",
+     "precio": 9000.0
+    }
+   ]
+  },
+  {
    "titulo": "JUSTIN BIEBER FEST - Edicion FERIA MERCH - Fiesta Fandom en Club Dorado",
    "fecha": "2026-12-19T23:30",
    "lugar": "Club Dorado Buenos Aires",
@@ -17870,35 +18351,6 @@
    ]
   },
   {
-   "titulo": "¡La Navidad de Baccarat! ¡Jo, jo, jo!",
-   "fecha": "2026-12-20T17:00",
-   "lugar": "Edificio Bencich",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-833106-rec.jpg",
-   "categoria": "Música / Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-balcanica-en-las-gemelas-bencich",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-balcanica-en-las-gemelas-bencich-573851",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-balcanica-en-las-gemelas-bencich-573852",
-     "precio": 58000.0
-    }
-   ]
-  },
-  {
    "titulo": "Bahiano por Forestando Musica & Ala Norte - Forest Dan TOM",
    "fecha": "2026-12-20T18:00",
    "lugar": "Forest Dan",
@@ -18006,7 +18458,7 @@
    "lugar": "CLUB TEMPLE - Espacio Studio",
    "ciudad": "CABA",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/emma-roach-studio-sessions-acompanada-por-fiorella-panzarese-583582-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835940-rec.jpg",
    "categoria": "Show",
    "enlaces": [
     {
@@ -18048,6 +18500,23 @@
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/ella-louis-70-anos-de-un-encuentro-extraordinario",
      "precio": 12000.0
+    }
+   ]
+  },
+  {
+   "titulo": "La Patria no se vende",
+   "fecha": "2026-12-20T20:00",
+   "lugar": "La Carbonera - San Telmo",
+   "ciudad": "CABA",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/la-patria-no-se-vende-584058-rec.jpg",
+   "categoria": "Música / Folklore",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/la-patria-no-se-vende",
+     "precio": 25000.0
     }
    ]
   },
@@ -18302,7 +18771,7 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/stukas-underground-en-lucille",
-     "precio": 25000.0
+     "precio": null
     }
    ]
   },
@@ -18870,23 +19339,6 @@
      "modulo": "alpogo",
      "url": "https://alpogo.com/evento/felipe-barrozo-intoxicados-29928",
      "precio": 20000.0
-    }
-   ]
-  },
-  {
-   "titulo": "La Chicana 30 años junto a grandes invitadxs",
-   "fecha": "2026-12-25T22:00",
-   "lugar": "Torquato Tasso",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-834421-rec.jpg",
-   "categoria": "Música / Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/la-chicana-30-anos-junto-a-grandes-invitadxs-583256",
-     "precio": 35000.0
     }
    ]
   },
@@ -20098,29 +20550,12 @@
    ]
   },
   {
-   "titulo": "ANOTATE ACÁ! CONVOCATORIA 2027",
-   "fecha": "2027-01-01T20:00",
-   "lugar": "CLUB TEMPLE - Espacio Arena",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/anotate-aca-convocatoria-2027-578722-rec.jpg",
-   "categoria": "Música / Alternative Rock",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/anotate-aca-convocatoria-2027-578722",
-     "precio": null
-    }
-   ]
-  },
-  {
    "titulo": "FIRST x MAREA",
    "fecha": "2027-01-01T23:30",
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576475-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835813-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20149,12 +20584,12 @@
    ]
   },
   {
-   "titulo": "OBEID x MAREA",
+   "titulo": "NACHO SCOPPA x MAREA",
    "fecha": "2027-01-02T23:55",
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576679-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835815-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20166,12 +20601,12 @@
    ]
   },
   {
-   "titulo": "x MAREA",
+   "titulo": "OBEID x MAREA",
    "fecha": "2027-01-03T23:55",
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576680-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835816-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20188,7 +20623,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576681-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835818-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20239,7 +20674,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576683-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835820-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20273,7 +20708,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576682-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835821-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20307,7 +20742,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576684-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835823-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20341,7 +20776,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576685-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835824-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20438,6 +20873,23 @@
    ]
   },
   {
+   "titulo": "STRACE - OPEN TO CLOSE - POOL PARTY & SUNSET",
+   "fecha": "2027-01-10T12:00",
+   "lugar": "Matias Strace",
+   "ciudad": "11 DE SEPTIEMBRE",
+   "provincia": "Buenos Aires",
+   "imagen": "https://imagenes.passline.com/eventos/strace-open-to-close-pool-party-sunset-584283-rec.jpg",
+   "categoria": "Música / Electrónica",
+   "enlaces": [
+    {
+     "portal": "Passline",
+     "modulo": "passline",
+     "url": "https://www.passline.com/eventos/strace-open-to-close-pool-party-sunset",
+     "precio": null
+    }
+   ]
+  },
+  {
    "titulo": "MEYDEY, TYSAN, MEMEY & MALASSU EN LA GOAT’S FEST",
    "fecha": "2027-01-10T19:00",
    "lugar": "Primer Piso Bar",
@@ -20477,7 +20929,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576686-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835826-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20494,7 +20946,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576687-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835827-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20511,7 +20963,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576689-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835828-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20562,7 +21014,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576690-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835829-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20613,7 +21065,7 @@
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576691-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835833-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -20693,29 +21145,12 @@
    ]
   },
   {
-   "titulo": "Jorge Fandermole",
-   "fecha": "2027-01-15T22:00",
-   "lugar": "Torquato Tasso",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-827802-rec.jpg",
-   "categoria": "Música / Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/jorge-fandermole",
-     "precio": 45000.0
-    }
-   ]
-  },
-  {
    "titulo": "x MAREA",
    "fecha": "2027-01-15T23:55",
    "lugar": "UFO POINT",
    "ciudad": "PINAMAR",
    "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/x-marea-576692-rec.jpg",
+   "imagen": "https://imagenes.passline.com/eventos/-835834-rec.jpg",
    "categoria": "Música / Electrónica",
    "enlaces": [
     {
@@ -21475,23 +21910,6 @@
    ]
   },
   {
-   "titulo": "Ariel Ardit | Lidia Borda",
-   "fecha": "2027-01-29T22:00",
-   "lugar": "Torquato Tasso",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-834372-rec.jpg",
-   "categoria": "Música / Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/ariel-ardit-lidia-borda-583252",
-     "precio": 55000.0
-    }
-   ]
-  },
-  {
    "titulo": "HERNAN CATTANEO - ON TOUR → STGO CHILE",
    "fecha": "2027-01-30T16:00",
    "lugar": "Parque Ciudad Empresarial",
@@ -21521,18 +21939,6 @@
      "portal": "Passline",
      "modulo": "passline",
      "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572598",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572599",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572603",
      "precio": 58000.0
     }
    ]
@@ -21568,52 +21974,6 @@
      "modulo": "ticketek",
      "url": "https://www.ticketek.com.ar/dillom/bendu-arena",
      "precio": 74750.0
-    }
-   ]
-  },
-  {
-   "titulo": "Ariel Ardit | Lidia Borda",
-   "fecha": "2027-01-30T22:00",
-   "lugar": "Torquato Tasso",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-834372-rec.jpg",
-   "categoria": "Música / Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/ariel-ardit-lidia-borda-583253",
-     "precio": 55000.0
-    }
-   ]
-  },
-  {
-   "titulo": "✨Noche de Cúpulas presenta Get Back🎶",
-   "fecha": "2027-01-31T17:00",
-   "lugar": "Edificio Bencich",
-   "ciudad": "CABA",
-   "provincia": "Buenos Aires",
-   "imagen": "https://imagenes.passline.com/eventos/-818777-rec.jpg",
-   "categoria": "Música / Classical Concert",
-   "enlaces": [
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572600",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572602",
-     "precio": 58000.0
-    },
-    {
-     "portal": "Passline",
-     "modulo": "passline",
-     "url": "https://www.passline.com/eventos/noche-de-cupulas-presenta-get-back-572604",
-     "precio": 58000.0
     }
    ]
   },
@@ -24680,6 +25040,23 @@
      "modulo": "alpogo",
      "url": "https://alpogo.com/evento/lopes-en-buenos-aires-argentina-2606-29447",
      "precio": 20000.0
+    }
+   ]
+  },
+  {
+   "titulo": "BARDEROS WORLD TOUR EN CÓRDOBA",
+   "fecha": "2027-07-03T20:00",
+   "lugar": "Club Paraguay Guemes",
+   "ciudad": "Córdoba",
+   "provincia": "Córdoba",
+   "imagen": "https://imagenes.alpogo.com/eventos/e86b644e-04aa-494f-8466-a0d8e8d6c72b.webp",
+   "categoria": "Recital",
+   "enlaces": [
+    {
+     "portal": "Alpogo",
+     "modulo": "alpogo",
+     "url": "https://alpogo.com/evento/barderos-world-tour-en-cordoba-30529",
+     "precio": 40000.0
     }
    ]
   },
